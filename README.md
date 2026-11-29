@@ -15,7 +15,6 @@
 | ☁️ **AuraHost** | Minecraft server hosting – wrote the Discord bot and set up & managed the Discord server | Node.js · Discord API |
 | 🔌 **[proxy-checker](https://github.com/tessdev1337/proxy-checker)** | Multithreaded HTTP/SOCKS5 proxy scraper & checker with a rich CLI | Python |
 | 🛡️ **Aura Security** *(WIP)* | Security suite for Minecraft servers – anticheat, auth, antibot | Java · Velocity |
-| 🌃 **UNDERDISTRICT** *(WIP)* | Open-world co-op crime & management sim | Unity · C# |
 
 ### 🧰 Tech
 
