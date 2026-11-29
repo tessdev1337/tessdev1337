@@ -12,7 +12,7 @@
 | Project | What it is | Stack |
 | --- | --- | --- |
 | 🌸 **[CuteKit Proxy](https://github.com/tessdev1337/proxy-checker)** | Proxy scraper & checker with a cute terminal dashboard – HTTP / SOCKS4 / SOCKS5, live stats, geolocation & ASN, JSON / TXT / CSV export | Go |
-| 🔎 **CuteKit Finder** | High-performance search API for NDJSON datasets – Discord bot, OAuth2 login, license system, admin panel, rate limiting | Go · MySQL · PostgreSQL |
+| 🔎 **[CuteKit Finder](https://github.com/tessdev1337/CuteKit-Finder-Api)** | High-performance search API for NDJSON datasets – Discord bot, OAuth2 login, license system, admin panel, rate limiting | Go · MySQL · PostgreSQL |
 | ☁️ **AuraHost** | Minecraft server hosting – wrote the Discord bot and set up & managed the Discord server | Node.js · Discord API |
 | 🛡️ **Aura Security** *(WIP)* | Security suite for Minecraft servers – anticheat, auth, antibot | Java · Velocity |
 
