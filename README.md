@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Go & backend dev from 🇵🇱</b><br/>
-  building <b>CuteKit</b> 🌸 & <b>Aura</b> 🛡️ · Minecraft infra · Discord bots · security tooling 🤍
+   Discord bots · security tooling 
 </p>
 
 ---
