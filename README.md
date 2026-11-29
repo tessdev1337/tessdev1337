@@ -18,8 +18,8 @@
 
 ### 🔐 Interests
 
-- backend & infrastructure for game servers
-- security tooling, pentesting my own projects, OSINT
+- backend & infrastructure for servers
+- security tooling, pentesting, OSINT, CSINT
 
 ### 🧰 Tech
 
