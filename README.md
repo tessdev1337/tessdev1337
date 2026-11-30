@@ -1,4 +1,3 @@
-<p align="center"><img src="assets/logo.png" alt="cutekit cat logo" width="120"></p>
 
 <h1 align="center">hey, I'm Tess 👋</h1>
 
