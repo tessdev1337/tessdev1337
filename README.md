@@ -15,7 +15,7 @@
 | 🔍 **[CuteKit Dorking](https://github.com/tessdev1337/CuteKit-Dorking)** | Google dork automation with a cute local dashboard – 58 built-in dorks, Serper / SerpApi / Brave, dedup, CSV / JSON export | Go |
 | 🌸 **[CuteKit Proxy](https://github.com/tessdev1337/proxy-checker)** | Proxy scraper & checker with a cute terminal dashboard – HTTP / SOCKS4 / SOCKS5, live stats, geolocation & ASN, JSON / TXT / CSV export | Go |
 | 🔎 **[CuteKit Finder](https://github.com/tessdev1337/CuteKit-Finder-Api)** | High-performance search API for NDJSON datasets – Discord bot, OAuth2 login, license system, admin panel, rate limiting | Go · MySQL · PostgreSQL |
-| ☁️ **AuraHost** *(WIP)* | Minecraft server hosting – wrote the Discord bot and set up & managed the Discord server | Node.js · Discord API |
+| ☁️ **AuraHost** *(WIP)* | Minecraft server hosting – wrote the Discord bot, an anticheat and Minecraft plugins, and set up & managed the Discord server | Node.js · Java · Discord API |
 | 🛡️ **Aura Security** *(WIP)* | Security suite for Minecraft servers – anticheat, auth, antibot | Java · Velocity |
 
 ### 🔐 Interests
