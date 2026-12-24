@@ -1,11 +1,6 @@
 
 <h1 align="center">hey, I'm Tess 👋</h1>
 
-<p align="center">
-  <b>Go & backend dev from 🇵🇱</b><br/>
-   Discord bots · security tooling 
-</p>
-
 ---
 
 ### 🔭 Projects
@@ -16,19 +11,6 @@
 | 🌸 **[CuteKit Proxy](https://github.com/tessdev1337/proxy-checker)** | Proxy scraper & checker with a cute terminal dashboard – HTTP / SOCKS4 / SOCKS5, live stats, geolocation & ASN, JSON / TXT / CSV export | Go |
 | 🔎 **[CuteKit Finder](https://github.com/tessdev1337/CuteKit-Finder-Api)** | High-performance search API for NDJSON datasets – Discord bot, OAuth2 login, license system, admin panel, rate limiting | Go · MySQL · PostgreSQL |
 | ☁️ **AuraHost** *(WIP)* | Minecraft server hosting – wrote the Discord bot, an anticheat and Minecraft plugins, and set up & managed the Discord server | Node.js · Java · Discord API |
-
-### 🔐 Interests
-
-- backend & infrastructure for servers
-- security tooling, pentesting, OSINT, CSINT
-
-### 🧰 Tech
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go,nodejs,js,py,java,mysql,postgres,discord&perline=8" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,vscode" />
-</p>
 
 ### 📫 Contact
 
